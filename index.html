@@ -116,6 +116,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:1.5rem
 .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);}
 .pcard{background:var(--black);padding:1.8rem 1.8rem 1.6rem;text-decoration:none;display:block;position:relative;transition:background .2s;}
 .pcard:hover{background:#0f0e08;}
+.pgrid > .pcard:last-child{grid-column:1 / -1;}
 .pcard:hover .pc-go{color:var(--gold);}
 .pc-num{font-family:'Bebas Neue',sans-serif;font-size:44px;color:#191919;line-height:1;margin-bottom:10px;}
 .pcard:hover .pc-num{color:#2e2a12;}
